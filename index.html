@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>AutoCSS Offline</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>AutoCSS (Offline)</h1>
+  <p>HTML → CSS automático (Grid / Flex). IA opcional.</p>
+
+  <label>HTML original (NO se modifica)</label>
+  <textarea id="htmlInput"></textarea>
+
+  <label>Imagen de referencia (opcional)</label>
+  <input type="file" id="imgInput" accept="image/*">
+
+  <div class="buttons">
+    <button id="btnCSS">🎨 Generar CSS</button>
+    <button id="btnIA">🤖 Generar CSS con IA</button>
+    <button id="btnHTML">🧱 Generar HTML mejorado</button>
+  </div>
+
+  <label>CSS generado</label>
+  <textarea id="cssOutput"></textarea>
+
+  <label>HTML mejorado (separado)</label>
+  <textarea id="htmlOutput"></textarea>
+
+  <h3>Preview</h3>
+  <iframe id="preview"></iframe>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
